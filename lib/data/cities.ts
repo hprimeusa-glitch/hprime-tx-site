@@ -1,9 +1,11 @@
 // Texas service area - H-Prime Appliance Repair: west Dallas-Fort Worth and Houston
 //
 // ZIP codes mirror the Google Ads geo targeting one for one: DFW = campaign
-// 24095002203 (89 ZIPs, expanded 2026-09-21 from the list the client sent on
-// 2026-09-17), Houston = the Houston campaign (96 ZIPs since 2026-11-18, from the
-// list the client sent that day).
+// 24095002203 and the Texas gym campaign 24431443112, which share one list
+// (152 ZIPs since 2026-11-30: 89 from the client's 2026-09-17 list, 33 Dallas
+// city codes added later, 30 from the client's Dallas list of 2026-11-30),
+// Houston = the Houston campaign (96 ZIPs since 2026-11-18, from the list the
+// client sent that day).
 // Only ZIPs with a live Google geo target constant are listed: PO-box-only and
 // REMOVAL_PLANNED codes (76004, 76124, 76161 and 41 others) carry no residents.
 //
@@ -46,13 +48,20 @@ export const cities: City[] = [
   // --- Dallas County (2026-09-21, not indexed yet) ---
   { slug: 'irving', name: 'Irving', county: 'dallas', indexed: false, zipCodes: ['75038', '75039', '75060', '75061', '75062', '75063'] },
   { slug: 'grand-prairie', name: 'Grand Prairie', county: 'dallas', indexed: false, zipCodes: ['75050', '75051', '75052', '75054'] },
-  { slug: 'dallas', name: 'Dallas', county: 'dallas', indexed: false, zipCodes: ['75211', '75212', '75236'] },
+  // Dallas city ZIPs plus suburbs that have no page of their own and share the
+  // Dallas page (the middleware sends their visitors here), added 2026-11-30 from
+  // the client's Dallas list: Addison 75001, Allen 75002 75013, Plano 75023 75024
+  // 75025 75074 75075 75093, Murphy 75094, Frisco 75034 75035 75036, Garland 75040
+  // 75042 75044, McKinney 75070 75072, Richardson 75080 75081 75082.
+  // 75205 and 75225 (Highland Park, University Park) also share the Dallas page.
+  { slug: 'dallas', name: 'Dallas', county: 'dallas', indexed: false, zipCodes: ['75201', '75202', '75203', '75204', '75205', '75206', '75207', '75208', '75209', '75210', '75211', '75212', '75214', '75215', '75218', '75219', '75220', '75223', '75224', '75225', '75226', '75228', '75229', '75230', '75231', '75233', '75235', '75236', '75238', '75240', '75242', '75243', '75244', '75246', '75247', '75248', '75251', '75252', '75254', '75270', '75287', '75390', '75001', '75002', '75013', '75023', '75024', '75025', '75034', '75035', '75036', '75040', '75042', '75044', '75070', '75072', '75074', '75075', '75080', '75081', '75082', '75093', '75094'] },
   { slug: 'coppell', name: 'Coppell', county: 'dallas', indexed: false, zipCodes: ['75019', '75099'] },
-  { slug: 'carrollton', name: 'Carrollton', county: 'dallas', indexed: false, zipCodes: ['75006'] },
+  { slug: 'carrollton', name: 'Carrollton', county: 'dallas', indexed: false, zipCodes: ['75006', '75007', '75010'] },
   { slug: 'farmers-branch', name: 'Farmers Branch', county: 'dallas', indexed: false, zipCodes: ['75234'] },
 
   // --- Denton County (2026-09-21, not indexed yet) ---
-  { slug: 'lewisville', name: 'Lewisville', county: 'denton', indexed: false, zipCodes: ['75057', '75067', '75077'] },
+  // The Colony 75056 (2026-11-30) shares the Lewisville page.
+  { slug: 'lewisville', name: 'Lewisville', county: 'denton', indexed: false, zipCodes: ['75056', '75057', '75067', '75077'] },
   { slug: 'flower-mound', name: 'Flower Mound', county: 'denton', indexed: false, zipCodes: ['75022', '75028'] },
   { slug: 'justin', name: 'Justin', county: 'denton', indexed: false, zipCodes: ['76247'] },
   { slug: 'roanoke', name: 'Roanoke', county: 'denton', indexed: false, zipCodes: ['76262'] },

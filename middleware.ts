@@ -65,6 +65,21 @@ const CITY_NAME_TO_SLUG: Record<string, string> = {
   'Trophy Club': 'roanoke',
   'Argyle': 'argyle',
   'Burleson': 'burleson',
+  // North Dallas and Collin County suburbs in the campaign ZIPs since 2026-11-30
+  // (no own page yet)
+  'Plano': 'dallas',
+  'Frisco': 'dallas',
+  'Allen': 'dallas',
+  'Lucas': 'dallas',
+  'Parker': 'dallas',
+  'McKinney': 'dallas',
+  'Murphy': 'dallas',
+  'Richardson': 'dallas',
+  'Garland': 'dallas',
+  'Addison': 'dallas',
+  'University Park': 'dallas',
+  'Highland Park': 'dallas',
+  'The Colony': 'lewisville',
   // Houston - Harris County
   'Houston': 'houston',
   'Bellaire': 'bellaire',
