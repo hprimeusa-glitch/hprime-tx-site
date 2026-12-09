@@ -49,7 +49,8 @@ const CITY_NAME_TO_SLUG: Record<string, string> = {
   'Mansfield': 'mansfield',
   'Kennedale': 'kennedale',
   'Crowley': 'crowley',
-  'Haslet': 'haslet',
+  // Haslet (76052) is not served since 2026-12-09: excluded in the ads, no page,
+  // visitors fall back to fort-worth below
   // Dallas-Fort Worth - Dallas, Denton and Johnson counties
   'Dallas': 'dallas',
   'Irving': 'irving',

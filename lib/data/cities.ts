@@ -3,7 +3,9 @@
 // ZIP codes mirror the Google Ads geo targeting one for one: DFW = campaign
 // 24095002203 and the Texas gym campaign 24431443112, which share one list
 // (152 ZIPs since 2026-11-30: 89 from the client's 2026-09-17 list, 33 Dallas
-// city codes added later, 30 from the client's Dallas list of 2026-11-30),
+// city codes added later, 30 from the client's Dallas list of 2026-11-30;
+// 151 since 2026-12-09, when the client asked to block 76052 Haslet and it
+// became an excluded location in the DFW campaigns),
 // Houston = the Houston campaign (96 ZIPs since 2026-11-18, from the list the
 // client sent that day).
 // Only ZIPs with a live Google geo target constant are listed: PO-box-only and
@@ -42,7 +44,6 @@ export const cities: City[] = [
   { slug: 'grapevine', name: 'Grapevine', county: 'tarrant', indexed: false, zipCodes: ['76051'] },
   { slug: 'mansfield', name: 'Mansfield', county: 'tarrant', indexed: false, zipCodes: ['76063'] },
   { slug: 'crowley', name: 'Crowley', county: 'tarrant', indexed: false, zipCodes: ['76036'] },
-  { slug: 'haslet', name: 'Haslet', county: 'tarrant', indexed: false, zipCodes: ['76052'] },
   { slug: 'kennedale', name: 'Kennedale', county: 'tarrant', indexed: false, zipCodes: ['76060'] },
 
   // --- Dallas County (2026-09-21, not indexed yet) ---
