@@ -15,7 +15,7 @@
     "@vercel/edge": "^1.2.2",
     "clsx": "^2.1.1",
     "lucide-react": "^0.562.0",
-    "next": "16.0.8",
+    "next": "16.5.1",
     "pg": "^8.22.0",
     "react": "19.0.0",
     "react-dom": "19.0.0",
@@ -33,7 +33,7 @@
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.0.8",
+    "eslint-config-next": "16.5.1",
     "tailwindcss": "^4",
     "typescript": "5.9.3"
   }
