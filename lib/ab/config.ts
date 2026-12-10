@@ -18,8 +18,6 @@ export type Experiment = {
 };
 
 export const EXPERIMENTS: Experiment[] = [
-  // A/A sanity experiment: renders nothing different; validates split + pipeline (SRM must pass).
-  { id: 'hprime-tx-aa-1', slot: 'aa', status: 'running', variants: ['A', 'B'] },
   // Short first step of the TX appliance lead form (LeadForm.tsx). Exposure = form opened.
   { id: 'hprime-tx-form-short', slot: 'form', status: 'running', variants: ['A', 'B'] },
 ];
