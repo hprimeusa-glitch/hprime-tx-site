@@ -81,6 +81,14 @@ export default function PrivacyPolicyPage() {
                 <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
                 <li><strong>With Your Consent:</strong> When you explicitly authorize us to share your information</li>
               </ul>
+
+              <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">Text Messages (SMS)</h3>
+              <p>
+                If you give us your mobile number and agree to receive text messages, H-Prime Co may send you service texts about your repair: appointment confirmations, technician arrival updates, invoices and follow-ups. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out at any time, or HELP for help.
+              </p>
+              <p>
+                No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties, except service providers that deliver the messages on our behalf.
+              </p>
             </section>
 
             <section>

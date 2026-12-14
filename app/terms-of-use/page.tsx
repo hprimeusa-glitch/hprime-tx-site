@@ -66,6 +66,19 @@ export default function TermsOfUsePage() {
                 We reserve the right to refuse service to any customer for any lawful reason, 
                 including but not limited to unsafe working conditions or abusive behavior.
               </p>
+
+              <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">Text Message (SMS) Terms</h3>
+              <p>
+                By providing your mobile number and agreeing to receive texts, you consent to receive service messages from H-Prime Co about your repair (appointment confirmations, technician arrival updates, invoices and follow-ups). Consent is not a condition of purchase. Message frequency varies. Msg &amp; data rates may apply.
+              </p>
+              <p>
+                Reply STOP to cancel; reply START to resubscribe. For help, reply HELP or contact{' '}
+                <a href="mailto:help@h-prime-co.com" className="text-orange-600 hover:underline">help@h-prime-co.com</a>
+                {' '}or{' '}
+                <a href="tel:7207846766" className="text-orange-600 hover:underline">(720) 784-6766</a>. Carriers are not liable for delayed or undelivered messages. See our{' '}
+                <Link href="/privacy-policy" className="text-orange-600 hover:underline">Privacy Policy</Link>
+                {' '}for how we handle your information.
+              </p>
             </section>
 
             <section>
