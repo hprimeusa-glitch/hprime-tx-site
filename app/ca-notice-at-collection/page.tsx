@@ -27,7 +27,7 @@ export default function CANoticeAtCollectionPage() {
               <p>
                 This California Notice at Collection applies to California residents and supplements 
                 our <Link href="/privacy-policy" className="text-orange-600 hover:underline">Privacy Policy</Link>. 
-                It describes how {BUSINESS_NAME}, operated by H-Prime Appliance Repair Services LLC, collects, uses, and 
+                It describes how {BUSINESS_NAME}, operated by H-Prime Co, collects, uses, and 
                 discloses personal information as required by the California Consumer Privacy Act (CCPA).
               </p>
             </section>
@@ -197,7 +197,7 @@ export default function CANoticeAtCollectionPage() {
               </p>
               <p>
                 <strong>{BUSINESS_NAME}</strong><br />
-                H-Prime Appliance Repair Services LLC<br />
+                H-Prime Co<br />
                 CO<br />
                 Phone: <a href={`tel:${PHONE_DISPLAY.replace(/\D/g, '')}`} className="text-orange-600 hover:underline">{PHONE_DISPLAY}</a><br />
                 Email: <a href={`mailto:${BUSINESS_EMAIL}`} className="text-orange-600 hover:underline">{BUSINESS_EMAIL}</a>

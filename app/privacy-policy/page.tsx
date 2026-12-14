@@ -19,13 +19,13 @@ export default function PrivacyPolicyPage() {
           <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
             <p className="text-sm text-gray-500">
               <strong>Effective Date:</strong> January 9, 2026<br />
-              <strong>Last Updated:</strong> January 9, 2026
+              <strong>Last Updated:</strong> December 14, 2026
             </p>
 
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Introduction</h2>
               <p>
-                {BUSINESS_NAME}, operated by H-Prime Appliance Repair Services LLC ("we," "us," or "our"), respects your 
+                {BUSINESS_NAME}, operated by H-Prime Co ("we," "us," or "our"), respects your 
                 privacy and is committed to protecting your personal information. This Privacy Policy 
                 explains how we collect, use, disclose, and safeguard your information when you visit 
                 our website or use our services.
@@ -172,7 +172,7 @@ export default function PrivacyPolicyPage() {
               </p>
               <p>
                 <strong>{BUSINESS_NAME}</strong><br />
-                H-Prime Appliance Repair Services LLC<br />
+                H-Prime Co<br />
                 CO<br />
                 Phone: <a href={`tel:${PHONE_DISPLAY.replace(/\D/g, '')}`} className="text-orange-600 hover:underline">{PHONE_DISPLAY}</a><br />
                 Email: <a href={`mailto:${BUSINESS_EMAIL}`} className="text-orange-600 hover:underline">{BUSINESS_EMAIL}</a>

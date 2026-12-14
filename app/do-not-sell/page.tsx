@@ -172,7 +172,7 @@ export default function DoNotSellPage() {
               </p>
               <p>
                 <strong>{BUSINESS_NAME}</strong><br />
-                H-Prime Appliance Repair Services LLC<br />
+                H-Prime Co<br />
                 CO<br />
                 Phone: <a href={`tel:${PHONE_DISPLAY.replace(/\D/g, '')}`} className="text-orange-600 hover:underline">{PHONE_DISPLAY}</a><br />
                 Email: <a href={`mailto:${BUSINESS_EMAIL}`} className="text-orange-600 hover:underline">{BUSINESS_EMAIL}</a>

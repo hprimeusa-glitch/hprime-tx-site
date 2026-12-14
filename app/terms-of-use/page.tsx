@@ -18,7 +18,7 @@ export default function TermsOfUsePage() {
           
           <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
             <p className="text-sm text-gray-500">
-              <strong>Last Updated:</strong> January 9, 2026
+              <strong>Last Updated:</strong> December 14, 2026
             </p>
 
             <section>
@@ -33,7 +33,7 @@ export default function TermsOfUsePage() {
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Services Description</h2>
               <p>
-                {BUSINESS_NAME}, operated by H-Prime Appliance Repair Services LLC, provides appliance repair services 
+                {BUSINESS_NAME}, operated by H-Prime Co, provides appliance repair services 
                 for residential and commercial customers. All services are subject to availability 
                 and scheduling.
               </p>
@@ -133,7 +133,7 @@ export default function TermsOfUsePage() {
               </p>
               <p>
                 <strong>{BUSINESS_NAME}</strong><br />
-                H-Prime Appliance Repair Services LLC<br />
+                H-Prime Co<br />
                 CO<br />
                 Phone: <a href={`tel:${PHONE_DISPLAY.replace(/\D/g, '')}`} className="text-orange-600 hover:underline">{PHONE_DISPLAY}</a><br />
                 Email: <a href={`mailto:${BUSINESS_EMAIL}`} className="text-orange-600 hover:underline">{BUSINESS_EMAIL}</a>

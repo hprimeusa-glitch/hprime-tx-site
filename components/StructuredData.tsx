@@ -35,7 +35,7 @@ export function LocalBusinessSchema({ name, city, county, service }: LocalBusine
     '@type': 'LocalBusiness',
     '@id': 'https://tx.h-prime-co.com/#organization',
     name: businessName,
-    legalName: 'H-Prime Appliance Repair Services LLC',
+    legalName: 'H-Prime Co',
     description: service 
       ? `Professional ${service} service in ${areaServed}. Same-day appointments for all major brands.`
       : `Professional appliance repair service in ${areaServed}. Same-day appointments for all major brands.`,
