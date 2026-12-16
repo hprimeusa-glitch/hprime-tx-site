@@ -160,6 +160,9 @@ export const CLOSED_DATE_RANGES: readonly ClosedRange[] = [
   // Taras 2026-11-07: Texas gym booking Nov 30 – Dec 4 reopened (closure was Denver-only).
   // Taras 2026-11-23: Thanksgiving, technicians off Thu Nov 26 – Sat Nov 28 (ads paused the same days).
   { from: '2026-11-26', to: '2026-11-28', label: 'Nov 26–28', forms: ['appliance', 'gym'] },
+  // Taras 2026-12-16: holidays Dec 24-25 and Dec 31 - Jan 1 (ads paused the same days).
+  { from: '2026-12-24', to: '2026-12-25', label: 'Dec 24–25', forms: ['appliance', 'gym'] },
+  { from: '2026-12-31', to: '2027-01-01', label: 'Dec 31 – Jan 1', forms: ['appliance', 'gym'] },
 ];
 
 export const closedRangeFor = (
