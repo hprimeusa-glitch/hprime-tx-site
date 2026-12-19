@@ -164,7 +164,7 @@ export default async function CityBrandApplianceRepairPage({ params }: PageProps
               {nearbyCities.map((nearbyCity) => (
                 <Link
                   key={nearbyCity.slug}
-                  href={`/cities/${nearbyCity.slug}/brands/${brandSlug}/services/${applianceSlug}-repair`}
+                  href={`/cities/${nearbyCity.slug}/brands/${brand.slug}/services/${appliance.slug}-repair`}
                   className="text-center p-4 bg-gray-50 rounded-lg hover:shadow-md transition"
                 >
                   <span className="text-gray-900 font-medium">{nearbyCity.name}</span>

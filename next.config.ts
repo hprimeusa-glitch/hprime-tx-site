@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { appliances } from "./lib/data/appliances";
 
 const nextConfig: NextConfig = {
   // Image optimization
@@ -54,6 +55,12 @@ const nextConfig: NextConfig = {
   // Redirects from old H-Prime WordPress site
   async redirects() {
     return [
+      // Old nearby-city links appended a second suffix to the service URL.
+      ...appliances.map(({ slug }) => ({
+        source: `/cities/:city/brands/:brand/services/${slug}-repair-repair`,
+        destination: `/cities/:city/brands/:brand/services/${slug}-repair`,
+        statusCode: 301 as const,
+      })),
       // Old service pages → New service pages
       {
         source: '/services/refrigerator-repair-service',
