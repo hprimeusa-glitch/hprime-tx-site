@@ -1,9 +1,10 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { NextRequest, NextResponse, after } from 'next/server';
 import { getPool } from '@/lib/db';
 import { TIME_SLOTS, MAX_BOOKINGS_PER_SLOT, businessNow, closedRangeFor, isBookingDay, isSlotOpen, isValidDateISO, marketForZip, slotKeyFor } from '@/lib/booking';
 import { parseFormType } from '@/lib/formType';
 import { abTrackServer } from '@/lib/ab/server';
 import { UID_COOKIE, assignments, isValidUid } from '@/lib/ab/core';
+import { pageLink, sendLeadToCrm } from '@/lib/crm';
 
 interface LeadData {
   name: string;
@@ -157,8 +158,8 @@ export async function POST(request: NextRequest) {
       lines.push(`🔧 <b>${isGym ? 'Equipment' : 'Appliance'}:</b> ${escapeHtml(data.appliance)}`);
     }
 
+    let when = '';
     if (data.preferredDate || data.preferredTimeSlot) {
-      let when = '';
       if (data.preferredDate) {
         const d = new Date(data.preferredDate + 'T00:00:00');
         when = isNaN(d.getTime())
@@ -257,6 +258,29 @@ export async function POST(request: NextRequest) {
         { status: 500 }
       );
     }
+
+    // Same lead to the client's CRM, after the response: the visitor never waits for it.
+    after(() =>
+      sendLeadToCrm({
+        site: 'texas',
+        name: data.name,
+        phone: phoneFormatted,
+        email: data.email,
+        address: addressLine,
+        equipment: data.appliance,
+        preferred: when,
+        utm_source: utmSource,
+        utm_medium: utmMedium,
+        utm_campaign: utmCampaign,
+        utm_content: utmContent,
+        utm_term: utmTerm,
+        gclid,
+        gbraid,
+        landing: landingPage,
+        referrer: landingReferrer,
+        page: pageLink(data.submission_page, request.headers.get('referer'), request.headers.get('host')),
+      })
+    );
 
     // A/B conversion, only after the lead reached Telegram. Never throws, max 1.5 s.
     await abTrackServer(request, 'lead', { form: formType });
